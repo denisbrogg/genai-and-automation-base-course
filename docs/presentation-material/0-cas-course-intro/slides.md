@@ -43,5 +43,11 @@ Inviare a <email>
 - con Python
 - un caso d'uso reale che vorrebbero affrontare
 
-<!-- n8n workflow per mettere in database i partecipanti e genera report document -->
-<!-- poi da evolvere in qualificazione di leads?-->
+<!-- Use the survey as the course-long example: prompt -> n8n workflow -> Python pipeline -> web app. -->
+<!-- Before using responses in class, explain the purpose and obtain consent. Minimize and anonymize data; use synthetic examples where appropriate. -->
+
+---
+
+# Survey
+
+<!-- Fil rouge: analyze the responses with a prompt (L1), automate with n8n (L2), rebuild in Python (L3), expose through a web app (L4). Reuse a small anonymized/synthetic dataset; explain purpose, obtain consent and avoid treating the teaching example as a production participant database. -->
