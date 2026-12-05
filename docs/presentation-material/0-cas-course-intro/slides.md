@@ -28,7 +28,7 @@ Orario: 17:30 - 20:00
 
 # Docente
 
-Denis Broggini, Senior AI Engineer @ Artificialy SA
+### Denis Broggini, AI Solution Engineer @ Artificialy SA
 
 Progettazione, sviluppo e messa in produzione di soluzioni IA per Banking, Insurance e PA
 
@@ -45,9 +45,3 @@ Inviare a <email>
 
 <!-- Use the survey as the course-long example: prompt -> n8n workflow -> Python pipeline -> web app. -->
 <!-- Before using responses in class, explain the purpose and obtain consent. Minimize and anonymize data; use synthetic examples where appropriate. -->
-
----
-
-# Survey
-
-<!-- Fil rouge: analyze the responses with a prompt (L1), automate with n8n (L2), rebuild in Python (L3), expose through a web app (L4). Reuse a small anonymized/synthetic dataset; explain purpose, obtain consent and avoid treating the teaching example as a production participant database. -->
