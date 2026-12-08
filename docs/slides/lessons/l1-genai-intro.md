@@ -698,7 +698,26 @@ Use AI confidently—and know when to slow down.
 
 <!-- https://www.tio.ch/dal-mondo/attualita/1951239/rapporto-guerra-intelligence-nave-chatbot -->
 
+---
 
+## Real-world examples of GenAI risks
+
+
+<div class="mt-5 text-sm">
+
+| Category | What happened | Article |
+|:--|:--|:--|
+| **Reliability & Information Integrity** | Deloitte delivered a $440,000 government report containing AI-generated fabricated references and citations. | [The Guardian](https://www.theguardian.com/australia-news/2025/oct/06/deloitte-ai-report-australian-government-refund) |
+| **Security & Misuse** | A prompt injection vulnerability in Microsoft 365 Copilot could expose confidential information without user interaction. | [SC Media – EchoLeak](https://www.scworld.com/) |
+| **Privacy, Data & IP** | Samsung employees uploaded confidential source code and internal information to ChatGPT. | [OECD AI Incidents Monitor](https://oecd.ai/en/incidents) |
+| **Fairness & Ethics** | Bloomberg testing found racial and gender biases in AI-generated recruitment recommendations. | [Bloomberg](https://www.bloomberg.com/) |
+| **Human & Organizational Risks** | An intelligence report allegedly misidentified a Chinese vessel after an analyst relied on an AI chatbot. | [Ticinonline](https://www.tio.ch/dal-mondo/attualita/1951239/rapporto-guerra-intelligence-nave-chatbot) |
+
+</div>
+
+<div class="mt-6 rounded-lg bg-slate-800/60 p-4 text-sm text-slate-200">
+  These are not hypothetical risks: generative AI failures and misuse have already created real-world security, financial, reputational and operational consequences.
+</div>
 
 ---
 layout: center
