@@ -82,19 +82,6 @@ Examples may overlap: the best solution is not always GenAI. Start with the prob
 
 ---
 
-## What LLMs are good and bad at
-
-| Strong | Weak |
-|---|---|
-| Language: rewrite, translate, summarise | Facts it never saw or cannot verify |
-| Pattern-following, formats, code | Exact arithmetic and counting |
-| Brainstorming, drafting | Knowing what it does not know |
-| Following instructions in context | Same answer every time |
-
-> It predicts a *plausible* continuation, not a *verified* one.
-
----
-
 ## What is an LLM - Concretely
 
 ![](imgs/weights-engine.svg)
@@ -205,6 +192,19 @@ Follow the style guide.
 
 ---
 
+## What LLMs are good and bad at
+
+| Strong | Weak |
+|---|---|
+| Language: rewrite, translate, summarise | Facts it never saw or cannot verify |
+| Pattern-following, formats, code | Exact arithmetic and counting |
+| Brainstorming, drafting | Knowing what it does not know |
+| Following instructions in context | Same answer every time |
+
+> It predicts a *plausible* continuation, not a *verified* one.
+
+---
+
 ## Open weights vs. closed models
 
 | Open weights | Closed (proprietary) |
@@ -224,7 +224,7 @@ Follow the style guide.
 
 ## How to choose a model or provider
 
-![w:600](imgs/how-to-choose.svg)
+![w:1000](imgs/how-to-choose.svg)
 
 ---
 
@@ -234,7 +234,7 @@ Follow the style guide.
 |---|---|---|---|---|
 | Brainstorming slide titles | Public | Low | Generic | Any mainstream chat assistant |
 | Summarising client contracts | Confidential | Medium | Long documents | Enterprise plan with no-training terms, or CH/EU hosting |
-| High-volume ticket tagging | Internal | Must be tiny | Narrow, repetitive | Small or open-weights model, self-hosted |
+| High-volume ticket tagging | Internal | Must be tiny | Narrow, repetitive | Small or open-weights model, self-hosted, fine-tuned |
 
 <!-- Providers by family, for orientation only (no ranking): US big tech, Chinese labs, European and Swiss options (e.g. Mistral, Apertus). Check data-residency terms before recommending anything. -->
 <!-- Ask the room: where would YOUR tasks fall in this table? -->
@@ -500,85 +500,31 @@ MITIGATIONS IN DETAIL
 - Log what the agent read and did, and review it.
 - No filter is reliable today: design so that a successful injection has limited impact.
 -->
+
 ---
 
-## Privacy: what leaves your computer?
+## Risk 6: Privacy and data leakage
 
-![w:1150](diagrams/12-data-flow.svg)
+- **The risk:** everything you type, attach or connect leaves your perimeter. You lose control over where it is stored, who can read it and what it is reused for
+- **Worst case:** client, employee or company secrets exposed or reused; a breach of GDPR or the Swiss LPD: fines, personal liability, lost trust
+- **Mitigations:** send the minimum; use approved business plans under contract; check the provider's terms and settings
 
 <!--
-DRAWIO PROMPT: "Your prompt is sent to someone else's servers".
-Left: a laptop icon with a person, containing four small chips stacked: "Prompt", "Attached files", "Screenshots", "Connected data (mail, drive)".
-Center: a thick arrow crossing a dashed vertical line labelled "Your organisation's perimeter" into a cloud box "Provider servers" (blue).
-Inside the cloud, three sub-boxes with orange question marks: "Stored? For how long?", "Used for training?", "Who can access it?". A small map pin with a flag-question icon: "Which country's law applies?".
-Right: an arrow back to the laptop labelled "Answer".
-Follow the style guide.
+EXAMPLES
+- Source code: in 2023 Samsung employees reportedly pasted confidential code and meeting notes into ChatGPT; the company then restricted generative AI tools.
+- Regulators: Italy's authority (Garante) fined OpenAI 15 million euros in December 2024 over legal basis and transparency of ChatGPT's data processing.
+- Retention: in 2025 a US court order required a provider to keep chat logs, including chats users had deleted.
+- Sharing: shared chat links that ended up indexed by search engines (2025).
+- Hidden data: screenshots showing other tabs, files with metadata or tracked changes, spreadsheets with hidden sheets.
+- Shadow AI: staff using personal accounts for work because the approved tool is missing or slower.
+- Connectors: a connected mailbox or drive gives the assistant far more access than the question needs.
+MITIGATIONS IN DETAIL
+- Decide which data classes may go to which tool, and write it down.
+- Provide an approved tool: people use personal accounts when there is none.
+- Prefer business plans with a data processing agreement and training switched off.
+- Minimise and pseudonymise before sending (see the slides that follow).
+Verify the examples and their current status before presenting.
 -->
-
-<!-- Brainstorm with the room before showing: "What do you think happens to what you type?" -->
-
----
-
-## Privacy: settings and plans matter
-
-- **Consumer vs. business plans** often differ in training use and retention
-- Check: training opt-out, chat history, memory features, data residency
-- **Provider terms** are the rule, not marketing pages
-- Files, screenshots, and connectors count as data too
-
-<!-- Show where the data controls live in the interface used in the demo. -->
-
----
-
-## Privacy: minimise before you send
-
-- **Data minimisation**: send only what the task needs
-- **Anonymise or pseudonymise**: replace names, IDs and amounts with placeholders
-- **Access control**: who in your organisation may use which tool for which data?
-- **Consent**: do you have the right to share this data with this provider?
-
-| Instead of | Try |
-|---|---|
-| "Mario Rossi, AHV 756.xxxx..., owes CHF 12,430" | "Client A, owes CHF X" |
-
----
-
-## Compliance: the rules in the background
-
-![bg right:50% fit](imgs/data-protection.svg)
-
-> General orientation, not legal advice. When in doubt, ask your DPO or legal team.
-
-<!--
-DRAWIO PROMPT: "Concentric layers of rules around every AI use".
-Four concentric rounded rectangles (or circles), outermost to innermost, each with a different tint and a label on its top edge:
-Outer "EU: GDPR, EU AI Act (if you serve EU users)";
-Second "Switzerland: revised Data Protection Act (nLPD / FADP)";
-Third "Sector rules: banking secrecy, medical confidentiality, professional secrecy";
-Innermost (teal, highlighted) "Company policy: often stricter than the law", with a small person-at-laptop icon in the center labelled "You".
-Follow the style guide.
--->
-
----
-
-## Verification and human review
-
-- **Verify** every claim that matters: figures, names, dates, citations, legal references
-- Ask the model for **sources**, then open them yourself
-- Use a **second look**: another person, another tool, or the original document
-- The more **consequential** the decision, the stronger the review
-
----
-
-## Good practice: golden rules
-
-1. **Do not paste** secrets or sensitive data into unapproved tools
-2. **Use approved** providers and the right plan
-3. **Minimise and anonymise** what you send
-4. **Verify** anything important before it leaves your desk
-5. **Keep a human** in the loop for consequential or irreversible actions
-6. **Disclose** AI assistance where required
-7. **Least privilege** for connectors and tools
 
 ---
 
@@ -595,19 +541,11 @@ Follow the style guide.
 
 ---
 
-## Your commitment
-
-# One thing you will try, or change, this week
-
-<!-- 2 min: each person says one thing, or writes it down. -->
-
----
-
 ## Next lesson (L2)
 
 **From chat to workflows and agents**
 
-- LLM vs. workflow vs. agent
+- Human + LLM vs. workflow vs. agent
 - Building effective agents
 - Automations with n8n
 - Calling models from Python
