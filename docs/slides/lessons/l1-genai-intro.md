@@ -169,13 +169,21 @@ layout: two-cols
 
 ## Post-training
 
+<br><br>
+
 ### Coach how the model responds
 
 - Preference data compares better and worse answers
 - Training encourages helpful, safe, on-target behaviour
 - Instruction-following and safety techniques shape responses
 
+<div class="mt-3 rounded-xl bg-blue-950/50 p-4 text-sm text-slate-100 text-align-center">
+  Analogy: Refines conduct
+</div>
+
 ::right::
+
+<br><br>
 
 <img src="./l1-genai-intro/imgs/rlhf.svg" class="mx-auto mt-4 max-h-90 max-w-full object-contain" />
 
@@ -189,35 +197,33 @@ layout: default
 <img src="./l1-genai-intro/imgs/host-llm-inference.svg" class="mx-auto mt-6 max-h-110 max-w-full object-contain" />
 
 ---
-layout: two-rows
+layout: two-cols
 ---
+
 ## Model size
 
-<div class="mt-9 grid grid-cols-2 gap-5">
-  <div class="rounded-2xl border border-slate-700 bg-slate-800/70 p-8 text-slate-100">
-    <div class="text-sm uppercase tracking-wider text-slate-300">Large models · LLMs</div>
-    <div class="mt-3 text-2xl font-bold">Broad capability</div>
-    <ul class="mt-4 space-y-2 text-sm">
-      <li>Complex tasks and broad knowledge</li>
-      <li>Often higher cost and latency</li>
-      <li>Usually run in provider cloud</li>
-    </ul>
-  </div>
-  <div class="rounded-2xl border border-cyan-500/50 bg-cyan-950/40 p-8 text-slate-100">
-    <div class="text-sm uppercase tracking-wider text-cyan-300">Small models · SLMs</div>
-    <div class="mt-3 text-2xl font-bold">Focused efficiency</div>
-    <ul class="mt-4 space-y-2 text-sm">
-      <li>Narrow tasks, on-device, high volume</li>
-      <li>Often lower cost and latency</li>
-      <li>Can run on a laptop or own server</li>
-    </ul>
-  </div>
-</div>
+<br>
 
-#TODO: model size comparison like solar system
+**Large Language Models**
 
+- Complex tasks and broad knowledge
+- Often higher cost and latency
+- Usually run in provider cloud
+
+<br>
+
+**Small Language Models**
+
+- Narrow tasks, on-device, high volume
+- Often lower cost and latency
+- Can run on a laptop or own server
 
 <div class="mt-5 text-sm opacity-70">A well-trained small model can beat a poorly trained large one on a specific task.</div>
+
+::right::
+
+<img src="./l1-genai-intro/imgs/model-size-comparison.svg" class="mx-auto mt-3 max-h-105 max-w-full object-contain" />
+
 
 ---
 
@@ -377,6 +383,37 @@ layout: two-cols
 ::right::
 
 
+
+---
+
+## Chain-of-thought: break a task into steps
+
+<div class="mt-5 text-lg text-slate-200">For multi-step tasks, ask for a concise, checkable explanation—not just a final answer.</div>
+
+<div class="mt-6 grid grid-cols-3 gap-4 text-slate-100">
+  <div class="rounded-xl border-t-4 border-cyan-500 bg-cyan-950/50 p-5">
+    <div class="text-xs uppercase tracking-wider text-cyan-300">1 · Understand</div>
+    <div class="mt-2 font-semibold">What do we need to find?</div>
+    <div class="mt-2 text-sm">Vegetarian meals for 3/8 of 48 guests</div>
+  </div>
+  <div class="rounded-xl border-t-4 border-blue-500 bg-blue-950/50 p-5">
+    <div class="text-xs uppercase tracking-wider text-blue-300">2 · Work it out</div>
+    <div class="mt-2 font-semibold">Calculate in small steps</div>
+    <div class="mt-2 font-mono text-sm">48 ÷ 8 = 6<br>6 × 3 = 18</div>
+  </div>
+  <div class="rounded-xl border-t-4 border-emerald-500 bg-emerald-950/50 p-5">
+    <div class="text-xs uppercase tracking-wider text-emerald-300">3 · Check</div>
+    <div class="mt-2 font-semibold">Does the result fit?</div>
+    <div class="mt-2 text-sm">18 out of 48 is 3/8</div>
+  </div>
+</div>
+
+<div class="mt-5 rounded-xl bg-slate-800 p-5 text-slate-100">
+  <span class="text-xs uppercase tracking-wider text-cyan-300">Prompt</span>
+  <div class="mt-2">“An event has 48 guests. If 3/8 choose vegetarian meals, how many should we prepare? Show the calculation and check the result.”</div>
+</div>
+
+<div class="mt-4 text-center text-sm opacity-70">A clear explanation is useful to review, but it does not guarantee the answer is correct or reveal the model’s private reasoning.</div>
 
 ---
 
