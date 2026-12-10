@@ -15,6 +15,10 @@ src: ./lessons/l1-genai-intro.md
 ---
 
 ---
+src: ./lessons/l1-genai-intro-bonus.md
+---
+
+---
 src: ./lessons/l2-automations.md
 ---
 

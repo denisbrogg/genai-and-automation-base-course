@@ -48,27 +48,47 @@ Prompts vs. Workflows vs. Agents
 <!-- Cambiano nel livello di autonomia -->
 
 ---
+
+## Single Prompt
+
+---
+
+## Workflow
+
+---
+
+## Agent
+
+---
+
+## Difference is in the Autonomy
+
+<!-- xy axis with agency and ....? positioning the three above -->
+
+---
+
+## Automation
+
+<!-- Trigger che fa partire un prompt | workflow | agent, analogia della smart home. -->
+
+
+---
 layout: section
 ---
 
 # 02 · In-app Automations
 
-Scheduled tasks with built-in connectors and actions
-
-<!-- Brief examples: scheduled tasks, built-in connectors and actions. Explain that availability and permissions vary by product. -->
-
----
-layout: section
----
-
-# 03 · APIs
-
-Bringing the model intelligence out of the web interface
+<!-- demo chatgpt -->
+<!-- demo copilot -->
 
 ---
 layout: section
 ---
 
-# 03 · n8n
+# 03 · Custom Automations - n8n
 
 Design workflows via UI
+
+<!-- Discord/Telegram -> LLM + Clockify MCP -->
+<!-- Discord/Telegram -> LLM -> Google Sheets -> Python script -->
+<!-- Gmail -> Jev -> Split Umano / Risposta Automatica / Workflow rimborso -->

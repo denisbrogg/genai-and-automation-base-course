@@ -1,7 +1,5 @@
 {
     "slidev.include": [
-        "**/slides.md",
-        "docs/slides/lessons/l1-genai-intro.md",
-        "docs/slides/lessons/l0-course-intro.md"
+        "docs/slides/lessons/*.md",
     ]
 }

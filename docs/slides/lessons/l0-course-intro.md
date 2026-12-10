@@ -82,7 +82,7 @@ layout: center
   <!-- Right Column: Rounded Thumbnail -->
   <div class="shrink-0">
     <img
-      src="../l0-course-intro/imgs/denis-thumbnail.jpeg"
+      src="./l0-course-intro/imgs/denis-thumbnail.jpeg"
       alt="Denis Broggini"
       class="h-32 w-32 rounded-full object-cover ring-2 ring-cyan-300/40 ring-offset-4 ring-offset-transparent shadow-xl"
     />
@@ -101,7 +101,7 @@ background: '#101827'
 <br>
 <br>
 
-Invia una mail a `denis.broggini@supsi.ch`indicando:
+Invia una mail a `denis.broggini.supsi@gmail.com`indicando:
 
 - Il tuo ruolo
 - La tua esperienza con ChatGPT o altri servizi di AI generativa
