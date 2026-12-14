@@ -394,5 +394,3 @@ Design workflows via UI
 
 **Goal:** classify and dispatch support tickets
 
-<!-- Live build ~15 min. Reuse the Ticket structure from the Python slide. Keep temperature/model options out of scope. -->
-

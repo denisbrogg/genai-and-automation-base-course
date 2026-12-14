@@ -10,74 +10,44 @@ transition: slide-left
 
 ---
 
-## Recap
-
-<!-- Trace one response through the workflow; identify what the platform handled and what the developer still needs to specify. -->
-
----
-
 # Part 1 - Coding 3.0
 
 <!-- Connect AI-assisted coding ideas to the API and Python practice in this lesson. -->
 
 ---
 
-## Karpathy's talk summary in key points
+## Evolution of Code
+
+<br>
+<img src="./l3-code-integr/karpathy-ycomb.png" class="mx-auto max-h-90" />
+<br>
+Source: <a href="https://www.youtube.com/watch?v=LCEmiRjPEtQ">Software is changing (again) - A. Karpathy @ Y Combinator - Jun 2025</a>
+
 
 <!-- Karpathy's talk summary in key points; connect the ideas to practical coding with an LLM rather than treating it as a separate general talk. -->
 
 ---
 
-## Chat vs. API
-
-<!-- Compare explicit messages/context, programmatic inputs/outputs, credentials, cost, latency and control. Connect the API to the coding work in this lesson. -->
-
----
-
 ## OpenAI Library (Python)
 
-<!-- Short code-along: environment, package, client, messages, response. Use environment variables for secrets; do not print or commit keys. -->
+<br>
+
+Resources:
+
+- https://platform.openai.com/chat/edit?models=gpt-6.3-astra
+- https://developers.openai.com/api/docs/guides/text
+- https://www.anthropic.com/research/building-effective-agents
 
 ---
 
-## Context
+## Coding Session
 
-<!-- Build on the initial call: system/developer/user instructions as applicable, conversation state, structured output, streaming, and handling incomplete/error responses. -->
+<br>
 
----
-
-## Practice
-
-<!-- Incremental code-along: pass one anonymized response and the L1 prompt to the API; inspect and validate the returned structured result. -->
-
----
-
-# Part 2 - Building Effective Agents
-
-<!-- Read selected ideas from Anthropic's Building Effective Agents: start with the simplest adequate system, compose clear steps, evaluate, and add complexity only when needed. Relate concepts to the survey workflow. -->
-
----
-
-## Tool Calling
-
-<!-- Define tool schema, model request, application-side execution and result handoff. Emphasize that the model requests a tool; application code controls execution. -->
-
----
-
-## Practice
-
-<!-- 80 min code-along using a prepared notebook, interleaved with short explain-then-implement steps: load a small anonymized/synthetic dataset; call the model; validate structured outputs; optionally expose one bounded tool (e.g. aggregate counts); summarize results; save/export a report. Include error handling and a quick evaluation check. -->
-
----
-
-## Review
-
-<!-- Check outputs against source responses, handle failures/rate limits, estimate call costs, keep secrets out of notebooks/repositories, and avoid sending identifiable responses without approval. -->
-
----
-
-# Recap & Next Steps
-
-<!-- The pipeline is ready to be exposed through a small web app in L4. -->
-
----
+1. Simple LLM Call
+2. Structured output example
+3. Support Workflows:
+    1. All LLM
+    2. Decision Model
+4. Langgraph
+5. Comparison
