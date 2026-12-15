@@ -392,5 +392,11 @@ Design workflows via UI
 
 <br><br>
 
-**Goal:** classify and dispatch support tickets
+**Goal:** Operate autonomous support platform
+
+<br><br>
+
+"Read the incoming emails. Spam or phishing emails are ignored. Requests of support are answered with an agent, request of refund under 50 CHF are automatically executed, otherwise they are inserted in the system waiting for human approval. Lastly, potential lead emails are sent to our sales representative."
+
+<!-- whiteboard session with tns -->
 

@@ -1,5 +1,12 @@
 {
     "slidev.include": [
         "docs/slides/lessons/*.md",
+        "slides/lessons/l0-course-intro.md",
+        "slides/lessons/l2-automations.md",
+        "slides/lessons/l5-industry-use-cases.md",
+        "slides/lessons/l1-genai-intro.md",
+        "slides/lessons/l4-agentic-engineering.md",
+        "slides/lessons/l1-genai-intro-bonus.md",
+        "slides/lessons/l3-integrations.md"
     ]
 }
